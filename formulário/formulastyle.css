@@ -1,0 +1,18 @@
+body {
+    background-color:rgb(14, 15, 14);
+    color: rgb(227, 226, 228);
+    text-align:center;
+    font-size: 1.4rem;
+    -webkit-text-stroke: 0.4px;
+    -webkit-text-stroke-color: rgb(0, 0, 0);
+}
+
+.fundo {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-image: url(oceano.avif); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+          <title>Formulário</title>
+          <link rel="stylesheet" href="formulastyle.css">
+    </head>
+    <body>
+        <main>
+            <section class="fundo">
+    <h1> Formulário </h1>
+        <form action="enviar" method="post">
+            <label> Digite seu nome:</label>
+            <input type="text" id="nome" required>
+            <p></p>
+                <label> Digite seu Email:</label>
+                <input type="email" id="email" required>   
+                <p></p>        
+                             <label> Digite sua senha:</label>
+                                <input type="password" id="senha" required>
+                                <p></p>
+                                <span> Selecione o curso desejado: </span>
+                                <p></p>
+                                   <input type="radio" id="info" name="curso" value="sim">
+                                    <label for="info">Informática</label>
+                                    <p></p>
+                                        <input type="radio" id="desenvolvimento" name="curso" value="sim">
+                                          <label for="desenvolvimento">Des. de Sistemas</label>
+                                            <p></p>
+                                                <input type="radio" id="ia" name="curso" value="sim">
+                                                    <label for="ia">IA</label>
+                                                        <p></p> 
+
+        <button type="submit"> Enviar Respostas </button>
+        </form>
+        </section>
+    </main>
+    </body>
+</html>
